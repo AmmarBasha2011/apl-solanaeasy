@@ -1,0 +1,20 @@
+{
+  "name": "solanaeasy",
+  "package": "solanaeasy",
+  "version": "1.0.0",
+  "title": "مكتبة solanaeasy للغة APL",
+  "description": "مكتبة solanaeasy للغة APL. كلمات عربية للغة APL تلف حزمة solanaeasy.",
+  "entry": "solanaeasy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "solanaeasy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "solanaeasy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-solanaeasy"
+}
